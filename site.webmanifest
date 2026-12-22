@@ -1,7 +1,7 @@
 {
  "name": "Fleet Factory",
  "short_name": "Fleet Factor",
- "description": "Fleet Factory is a compliance-first harness that runs an unlimited number of dedicated AI agents who collaborate with your team to make your business more efficient and profitable.",
+ "description": "Fleet Factory is a compliance-first harness that builds 100 dedicated AI agents and unlimited sub-agents who collaborate with your team to make your business more efficient and profitable.",
  "start_url": "/",
  "display": "browser",
  "background_color": "#f4f3ea",

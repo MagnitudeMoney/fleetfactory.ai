@@ -1,6 +1,6 @@
 # Fleet Factory
 
-> Fleet Factory is a compliance-first harness that runs an unlimited number of dedicated AI agents who collaborate with your team to make your business more efficient and profitable.
+> Fleet Factory is a compliance-first harness that builds 100 dedicated AI agents and unlimited sub-agents who collaborate with your team to make your business more efficient and profitable.
 
 ---
 
@@ -10,7 +10,7 @@ Agents
 
 # Fleet Factory
 
-Fleet Factory is a compliance-first harness that runs an unlimited number of dedicated AI agents who collaborate with your team to make your business more efficient and profitable.
+Fleet Factory is a compliance-first harness that builds 100 dedicated AI agents and unlimited sub-agents who collaborate with your team to make your business more efficient and profitable.
 
 AVAILABILITY Pilots now
 
@@ -64,7 +64,7 @@ Proof
 
 Magnitude, the company that makes Fleet Factory, runs its own business on it. Each dot is a person or an agent; each line is a working relationship.
 
-Magnitude runs: 5 humans · 74 agents · 149 synapses
+Magnitude runs: 5 humans · 76 agents · 156 synapses on December 22, 2026 (live: https://inc.magnitude.money/api/inc/synapses)
 
 Your data
 
@@ -136,7 +136,7 @@ FleetMail FleetFeed
 
 **Team**
 
-Org chart Calendar Goals Projects Tasks [Linear](https://linear.app)
+Org chart Calendar Goals Projects Tasks Issues [Linear](https://linear.app)
 
 **Agents**
 
@@ -200,7 +200,7 @@ FleetMail FleetFeed
 
 **Team**
 
-Org chart Calendar Goals Projects Tasks
+Org chart Calendar Goals Projects Tasks Issues
 
 **Agents**
 
@@ -248,7 +248,7 @@ Frontier models [Anthropic](https://www.anthropic.com)
 
 **Team**
 
-Tasks [Linear](https://linear.app)
+Issues [Linear](https://linear.app)
 
 **Deployment**
 
@@ -264,15 +264,13 @@ Billing [Stripe (Web)](https://stripe.com) · [App Store (iOS)](https://develope
 
 **Investors**
 
-Decks [ElevenLabs](https://elevenlabs.io)
+Deck narration [ElevenLabs](https://elevenlabs.io)
 
 Pricing
 
 ## What does it cost?
 
 Every module, every person and every agent, at every stage. Your AI usage is billed by the frontier AI company you choose. Fleet Factory is designed to work with your monthly plan, instead of APIs so you never go over what you plan to spend.
-
-We recommend Claude Ultra ($200/mo.)
 
 ### Idea
 

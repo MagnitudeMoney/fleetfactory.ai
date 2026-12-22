@@ -1,12 +1,12 @@
 # Fleet Factory
 
-> Fleet Factory is a compliance-first harness that runs an unlimited number of dedicated AI agents who collaborate with your team to make your business more efficient and profitable.
+> Fleet Factory is a compliance-first harness that builds 100 dedicated AI agents and unlimited sub-agents who collaborate with your team to make your business more efficient and profitable.
 
 Fleet Factory is made by Magnitude Inc. (https://www.magnitude.money/).
 
 ## Pages
 
-- [Fleet Factory: AI agents for your business](https://fleetfactory.ai/): Fleet Factory is a compliance-first harness that runs an unlimited number of dedicated AI agents who collaborate with your team to make your business more efficient and profitable.
+- [Fleet Factory: AI agents for your business](https://fleetfactory.ai/): Fleet Factory is a compliance-first harness that builds 100 dedicated AI agents and unlimited sub-agents who collaborate with your team to make your business more efficient and profitable.
 - [Data processing addendum (DPA) · Fleet Factory](https://fleetfactory.ai/legal/dpa/): Fleet Factory Data processing addendum (DPA).
 - [Legal · Fleet Factory](https://fleetfactory.ai/legal/): Fleet Factory's legal documents.
 - [Privacy notice · Fleet Factory](https://fleetfactory.ai/legal/privacy/): Fleet Factory Privacy notice.
